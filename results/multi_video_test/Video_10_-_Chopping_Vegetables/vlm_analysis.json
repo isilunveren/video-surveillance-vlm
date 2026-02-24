@@ -1,0 +1,539 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_10_-_Chopping_Vegetables/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "jars",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "red pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "mushrooms",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "zucchini",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "knife",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "hands",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "parsley",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "steak",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "chili pepper",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "saltshakers",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "eggplant",
+        "action": "none",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jars\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"red pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"mushrooms\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"zucchini\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"knife\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"hands\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"parsley\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"steak\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"chili pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n     {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"saltshakers\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"eggplant\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 5.000532865524292
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 1.0,
+    "frame_path": "../results/multi_video_test/Video_10_-_Chopping_Vegetables/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "mushrooms",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "mushrooms",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "knife",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "zucchini",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "parsley",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "tomato",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "garlic",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "eggplant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "zucchini",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "knife",
+        "action": "cutting",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"mushrooms\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"mushrooms\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"knife\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"zucchini\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"parsley\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"tomato\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"garlic\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"eggplant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"zucchini\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"knife\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 5.429127931594849
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 2.0,
+    "frame_path": "../results/multi_video_test/Video_10_-_Chopping_Vegetables/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "jars",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "bell pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "mushroom",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "steak",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "chili pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bell pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "oil bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "knife",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "zucchini",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "herb",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "garlic",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "tomato",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "zucchini",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jars\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bell pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"mushroom\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"steak\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"chili pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bell pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"oil bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"knife\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"zucchini\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"herb\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n     {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"garlic\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"tomato\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"zucchini\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 4.8232550621032715
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 3.0,
+    "frame_path": "../results/multi_video_test/Video_10_-_Chopping_Vegetables/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "red pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "mushroom",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "meat",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "red pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "bowl",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "hand",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "knife",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "zucchini",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "parsley",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "salt shaker",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "salt shaker",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "eggplant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "yellow eggplant",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"red pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"mushroom\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"meat\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"red pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"bowl\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"hand\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"knife\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"zucchini\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"parsley\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"salt shaker\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"salt shaker\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"eggplant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n        {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"yellow eggplant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 5.935787916183472
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 4.0,
+    "frame_path": "../results/multi_video_test/Video_10_-_Chopping_Vegetables/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "jar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "oil bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "vegetable",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "parsley",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "salt and pepper shakers",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "raw meat",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "chili",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "pepper",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "mushroom",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "zucchini",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "knife",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "hand",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "vegetable",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "hand",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "hand",
+        "action": "cutting",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "tomato",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "garlic",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"jar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"oil bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"vegetable\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"parsley\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"salt and pepper shakers\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"raw meat\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"chili\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"pepper\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"mushroom\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"zucchini\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"knife\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"hand\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"vegetable\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"hand\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"hand\",\n      \"action\": \"cutting\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"tomato\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"garlic\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 6.455862045288086
+  }
+]

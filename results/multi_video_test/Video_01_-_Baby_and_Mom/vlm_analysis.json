@@ -1,0 +1,329 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "person",
+        "action": "talking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"person\",\n      \"action\": \"talking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.6886909008026123
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 1.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "person",
+        "action": "talking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"person\",\n      \"action\": \"talking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.943512201309204
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 2.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "looking up",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "holding person",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"looking up\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"holding person\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.1538920402526855
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 3.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A4",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.9510307312011719
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 4.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "person",
+        "action": "looking up",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"person\",\n      \"action\": \"looking up\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.45953106880188
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 5.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.9533751010894775
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 6.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "person",
+        "action": "holding",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "person",
+        "action": "holding",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"person\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"person\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.664135217666626
+  },
+  {
+    "frame_id": 7,
+    "timestamp": 7.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00007.jpg",
+    "detections": [
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.118973970413208
+  },
+  {
+    "frame_id": 8,
+    "timestamp": 8.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00008.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "person",
+        "action": "holding",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"person\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.6795270442962646
+  },
+  {
+    "frame_id": 9,
+    "timestamp": 9.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00009.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.182560682296753
+  },
+  {
+    "frame_id": 10,
+    "timestamp": 10.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00010.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash-exp'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '5s'}]}}"
+  },
+  {
+    "frame_id": 11,
+    "timestamp": 11.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00011.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash-exp'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '5s'}]}}"
+  },
+  {
+    "frame_id": 12,
+    "timestamp": 12.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00012.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'model': 'gemini-2.0-flash-exp', 'location': 'global'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '4s'}]}}"
+  },
+  {
+    "frame_id": 13,
+    "timestamp": 13.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00013.jpg",
+    "detections": [
+      {
+        "grid_cell": "A3",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding person",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "person",
+        "action": "looking up",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding person\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"person\",\n      \"action\": \"looking up\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.689028263092041
+  },
+  {
+    "frame_id": 14,
+    "timestamp": 14.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00014.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash-exp'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}"
+  },
+  {
+    "frame_id": 15,
+    "timestamp": 15.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00015.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash-exp'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '59s'}]}}"
+  },
+  {
+    "frame_id": 16,
+    "timestamp": 16.0,
+    "frame_path": "../results/multi_video_test/Video_01_-_Baby_and_Mom/frames/frame_00016.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'model': 'gemini-2.0-flash-exp', 'location': 'global'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '58s'}]}}"
+  }
+]

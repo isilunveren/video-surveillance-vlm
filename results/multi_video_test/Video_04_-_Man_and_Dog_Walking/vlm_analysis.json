@@ -1,0 +1,449 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "C4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "log",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"log\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.136025905609131
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 1.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "C2",
+        "object_type": "log",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"log\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.959878921508789
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 2.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "B3",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "fallen tree",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"fallen tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.9508678913116455
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 3.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tree trunk",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "tree trunk",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tree trunk\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"tree trunk\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.363842010498047
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 4.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tree trunk",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tree trunk\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.2912871837615967
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 5.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.7111899852752686
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 6.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "log",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"log\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.156301975250244
+  },
+  {
+    "frame_id": 7,
+    "timestamp": 7.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00007.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.9524657726287842
+  },
+  {
+    "frame_id": 8,
+    "timestamp": 8.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00008.jpg",
+    "detections": [
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n     {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.3643767833709717
+  },
+  {
+    "frame_id": 9,
+    "timestamp": 9.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00009.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "fallen tree",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"fallen tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.9567148685455322
+  },
+  {
+    "frame_id": 10,
+    "timestamp": 10.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00010.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tree trunk",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tree trunk\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.1582541465759277
+  },
+  {
+    "frame_id": 11,
+    "timestamp": 11.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00011.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "fallen tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"fallen tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.38372802734375
+  },
+  {
+    "frame_id": 12,
+    "timestamp": 12.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00012.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tree trunk",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tree trunk\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.162160873413086
+  },
+  {
+    "frame_id": 13,
+    "timestamp": 13.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00013.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "grass",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"grass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.539336919784546
+  },
+  {
+    "frame_id": 14,
+    "timestamp": 14.0,
+    "frame_path": "../results/multi_video_test/Video_04_-_Man_and_Dog_Walking/frames/frame_00014.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "dog",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tree trunk",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dog\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tree trunk\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.8541979789733887
+  }
+]

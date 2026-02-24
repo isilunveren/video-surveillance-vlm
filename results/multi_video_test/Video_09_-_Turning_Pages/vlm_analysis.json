@@ -1,0 +1,542 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "burning",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "eyeglasses",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "book",
+        "action": "being held",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"burning\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"eyeglasses\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"book\",\n      \"action\": \"being held\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n        {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n\n  ]\n}\n```",
+    "processing_time": 3.4393441677093506
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 0.968,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding book",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding book\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.63430118560791
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 1.935,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "book",
+        "action": "holding",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "notebook",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"book\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"notebook\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.800069808959961
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 2.903,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "book",
+        "action": "holding",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"book\",\n      \"action\": \"holding\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.891199827194214
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 3.871,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "book",
+        "action": "person holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "glasses",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "notebook",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "table",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "feather",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding book",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"book\",\n      \"action\": \"person holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"glasses\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"notebook\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"table\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"feather\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding book\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.6955392360687256
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 4.838,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "candle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"candle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.3416080474853516
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 5.806,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "book",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "notebook",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "glasses",
+        "action": "none",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"book\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"notebook\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"glasses\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.682126045227051
+  },
+  {
+    "frame_id": 7,
+    "timestamp": 6.773,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00007.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "burning",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding book",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "glasses",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "cloth",
+        "action": "none",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"burning\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding book\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"glasses\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"cloth\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.1215202808380127
+  },
+  {
+    "frame_id": 8,
+    "timestamp": 7.741,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00008.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "candle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "book",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"candle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"book\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.1267428398132324
+  },
+  {
+    "frame_id": 9,
+    "timestamp": 8.709,
+    "frame_path": "../results/multi_video_test/Video_09_-_Turning_Pages/frames/frame_00009.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "feather",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "glasses",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "book",
+        "action": "open",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "person",
+        "action": "holding book",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "candle",
+        "action": "burning",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "croissant",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "notebook",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "cup",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "calendar",
+        "action": "none",
+        "confidence": "low"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"feather\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"glasses\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"book\",\n      \"action\": \"open\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"person\",\n      \"action\": \"holding book\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"candle\",\n      \"action\": \"burning\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"croissant\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"notebook\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"cup\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"calendar\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.4768590927124023
+  }
+]

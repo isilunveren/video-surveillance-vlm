@@ -1,0 +1,203 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_05_-_Object_Removed_(Sunglasses)/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "sunglasses",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "pen",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "scissors",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"sunglasses\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pen\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"scissors\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.145899772644043
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 0.968,
+    "frame_path": "../results/multi_video_test/Video_05_-_Object_Removed_(Sunglasses)/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "sunglasses",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "pen",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "scissors",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"sunglasses\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pen\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"scissors\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.949070930480957
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 1.935,
+    "frame_path": "../results/multi_video_test/Video_05_-_Object_Removed_(Sunglasses)/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "sunglasses",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "hand",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "pen",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "scissors",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"sunglasses\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"hand\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pen\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"scissors\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.2642009258270264
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 2.903,
+    "frame_path": "../results/multi_video_test/Video_05_-_Object_Removed_(Sunglasses)/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "hand",
+        "action": "touching",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "sunglasses",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "pen",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "scissors",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"hand\",\n      \"action\": \"touching\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"sunglasses\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pen\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"scissors\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.9518918991088867
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 3.871,
+    "frame_path": "../results/multi_video_test/Video_05_-_Object_Removed_(Sunglasses)/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A2",
+        "object_type": "sunglasses",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "pen",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "scissors",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"sunglasses\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pen\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"scissors\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.0560338497161865
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 4.838,
+    "frame_path": "../results/multi_video_test/Video_05_-_Object_Removed_(Sunglasses)/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "C1",
+        "object_type": "pen",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "scissors",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "object",
+        "action": "falling",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "object",
+        "action": "falling",
+        "confidence": "low"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pen\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"scissors\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"object\",\n      \"action\": \"falling\",\n      \"confidence\": \"low\"\n    },\n        {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"object\",\n      \"action\": \"falling\",\n      \"confidence\": \"low\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.262117862701416
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 5.806,
+    "frame_path": "../results/multi_video_test/Video_05_-_Object_Removed_(Sunglasses)/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "C1",
+        "object_type": "pen",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "scissors",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pen\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"scissors\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.642359733581543
+  }
+]

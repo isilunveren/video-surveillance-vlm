@@ -1,0 +1,319 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "C1",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.4021837711334229
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 1.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "C3",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.2943100929260254
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 2.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "C3",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.565554141998291
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 3.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.052966833114624
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 4.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "pouring",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "hand",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"pouring\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"hand\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.23669695854187
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 5.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "pouring",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "hand",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "water",
+        "action": "flowing",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"pouring\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"hand\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"water\",\n      \"action\": \"flowing\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.9434149265289307
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 6.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "bottle",
+        "action": "pouring",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "water",
+        "action": "pouring",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "glass",
+        "action": "receiving water",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "water",
+        "action": "pouring",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "glass",
+        "action": "receiving water",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "table",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"pouring\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"water\",\n      \"action\": \"pouring\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"glass\",\n      \"action\": \"receiving water\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"water\",\n      \"action\": \"pouring\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"glass\",\n      \"action\": \"receiving water\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"table\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.076214075088501
+  },
+  {
+    "frame_id": 7,
+    "timestamp": 7.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00007.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "pouring water",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "water",
+        "action": "pouring",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "glass",
+        "action": "being filled",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "table",
+        "action": "none",
+        "confidence": "low"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"pouring water\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"water\",\n      \"action\": \"pouring\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"glass\",\n      \"action\": \"being filled\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"table\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.1561667919158936
+  },
+  {
+    "frame_id": 8,
+    "timestamp": 8.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00008.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "pouring",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "liquid",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"pouring\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"liquid\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.8511512279510498
+  },
+  {
+    "frame_id": 9,
+    "timestamp": 9.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00009.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.7418370246887207
+  },
+  {
+    "frame_id": 10,
+    "timestamp": 10.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00010.jpg",
+    "detections": [
+      {
+        "grid_cell": "C3",
+        "object_type": "glass",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "water",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"glass\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"water\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.6483397483825684
+  },
+  {
+    "frame_id": 11,
+    "timestamp": 11.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00011.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'model': 'gemini-2.0-flash-exp', 'location': 'global'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34s'}]}}"
+  },
+  {
+    "frame_id": 12,
+    "timestamp": 12.0,
+    "frame_path": "../results/multi_video_test/Video_08_-_Pouring_Water/frames/frame_00012.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash-exp'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34s'}]}}"
+  }
+]

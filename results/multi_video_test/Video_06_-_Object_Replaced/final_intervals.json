@@ -1,0 +1,625 @@
+[
+  {
+    "interval_id": "I0000",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "A1",
+    "start_frame": 0,
+    "end_frame": 6,
+    "start_time": 0.0,
+    "end_time": 5.806,
+    "confidence": "high",
+    "frame_count": 9,
+    "duration": 5.81,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0001",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 5.81
+      },
+      {
+        "target_interval_id": "I0002",
+        "target_object_type": "bottle",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 5.81
+      },
+      {
+        "target_interval_id": "I0003",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0005",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 4.84
+      },
+      {
+        "target_interval_id": "I0006",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0008",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 3.87
+      }
+    ]
+  },
+  {
+    "interval_id": "I0001",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "B1",
+    "start_frame": 0,
+    "end_frame": 6,
+    "start_time": 0.0,
+    "end_time": 5.806,
+    "confidence": "high",
+    "frame_count": 6,
+    "duration": 5.81,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0000",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 5.81
+      },
+      {
+        "target_interval_id": "I0002",
+        "target_object_type": "bottle",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 5.81
+      },
+      {
+        "target_interval_id": "I0003",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0005",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 4.84
+      },
+      {
+        "target_interval_id": "I0006",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0008",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 3.87
+      }
+    ]
+  },
+  {
+    "interval_id": "I0002",
+    "object_type": "bottle",
+    "action": "none",
+    "grid_cell": "A2",
+    "start_frame": 0,
+    "end_frame": 7,
+    "start_time": 0.0,
+    "end_time": 6.773,
+    "confidence": "high",
+    "frame_count": 8,
+    "duration": 6.77,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0000",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 5.81
+      },
+      {
+        "target_interval_id": "I0001",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 5.81
+      },
+      {
+        "target_interval_id": "I0003",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0005",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 4.84
+      },
+      {
+        "target_interval_id": "I0006",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0008",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 3.87
+      }
+    ]
+  },
+  {
+    "interval_id": "I0003",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 0,
+    "end_frame": 2,
+    "start_time": 0.0,
+    "end_time": 1.935,
+    "confidence": "high",
+    "frame_count": 3,
+    "duration": 1.94,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0000",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0001",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0002",
+        "target_object_type": "bottle",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0005",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0006",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0008",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.97
+      }
+    ]
+  },
+  {
+    "interval_id": "I0004",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 6,
+    "end_frame": 6,
+    "start_time": 5.806,
+    "end_time": 5.806,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0005",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "A3",
+    "start_frame": 0,
+    "end_frame": 5,
+    "start_time": 0.0,
+    "end_time": 4.838,
+    "confidence": "high",
+    "frame_count": 6,
+    "duration": 4.84,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0000",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 4.84
+      },
+      {
+        "target_interval_id": "I0001",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 4.84
+      },
+      {
+        "target_interval_id": "I0002",
+        "target_object_type": "bottle",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 4.84
+      },
+      {
+        "target_interval_id": "I0003",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0006",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0008",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 3.87
+      }
+    ]
+  },
+  {
+    "interval_id": "I0006",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 0,
+    "end_frame": 2,
+    "start_time": 0.0,
+    "end_time": 1.935,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 1.94,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0000",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0001",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0002",
+        "target_object_type": "bottle",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0003",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0005",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 1.94
+      },
+      {
+        "target_interval_id": "I0008",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.97
+      }
+    ]
+  },
+  {
+    "interval_id": "I0007",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 6,
+    "end_frame": 6,
+    "start_time": 5.806,
+    "end_time": 5.806,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0008",
+    "object_type": "tube",
+    "action": "none",
+    "grid_cell": "A4",
+    "start_frame": 1,
+    "end_frame": 5,
+    "start_time": 0.968,
+    "end_time": 4.838,
+    "confidence": "high",
+    "frame_count": 4,
+    "duration": 3.87,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0000",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 3.87
+      },
+      {
+        "target_interval_id": "I0001",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 3.87
+      },
+      {
+        "target_interval_id": "I0002",
+        "target_object_type": "bottle",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 3.87
+      },
+      {
+        "target_interval_id": "I0003",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.97
+      },
+      {
+        "target_interval_id": "I0005",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 3.87
+      },
+      {
+        "target_interval_id": "I0006",
+        "target_object_type": "tube",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.97
+      }
+    ]
+  },
+  {
+    "interval_id": "I0009",
+    "object_type": "hand",
+    "action": "holding bottle",
+    "grid_cell": "B2",
+    "start_frame": 3,
+    "end_frame": 3,
+    "start_time": 2.903,
+    "end_time": 2.903,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0010",
+    "object_type": "hand",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 3,
+    "end_frame": 3,
+    "start_time": 2.903,
+    "end_time": 2.903,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0011",
+    "object_type": "arm",
+    "action": "holding object",
+    "grid_cell": "B1",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.871,
+    "end_time": 3.871,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0012",
+    "object_type": "bottle",
+    "action": "none",
+    "grid_cell": "A1",
+    "start_frame": 7,
+    "end_frame": 7,
+    "start_time": 6.773,
+    "end_time": 6.773,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0013",
+    "object_type": "bottle",
+    "action": "none",
+    "grid_cell": "B1",
+    "start_frame": 7,
+    "end_frame": 7,
+    "start_time": 6.773,
+    "end_time": 6.773,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0014",
+    "object_type": "bottle",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 7,
+    "end_frame": 7,
+    "start_time": 6.773,
+    "end_time": 6.773,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0015",
+    "object_type": "bottle",
+    "action": "none",
+    "grid_cell": "A3",
+    "start_frame": 7,
+    "end_frame": 7,
+    "start_time": 6.773,
+    "end_time": 6.773,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0016",
+    "object_type": "bottle",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 7,
+    "end_frame": 7,
+    "start_time": 6.773,
+    "end_time": 6.773,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  }
+]

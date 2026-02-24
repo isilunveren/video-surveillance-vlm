@@ -1,0 +1,368 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.686706781387329
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 0.968,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n     {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.4579410552978516
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 1.935,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.363585948944092
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 2.903,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "hand",
+        "action": "holding bottle",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "hand",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"hand\",\n      \"action\": \"holding bottle\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"hand\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.8764967918395996
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 3.871,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "arm",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"arm\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.4632201194763184
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 4.838,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.4563357830047607
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 5.806,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "tube",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"tube\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.4040300846099854
+  },
+  {
+    "frame_id": 7,
+    "timestamp": 6.773,
+    "frame_path": "../results/multi_video_test/Video_06_-_Object_Replaced/frames/frame_00007.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "bottle",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"bottle\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.25105619430542
+  }
+]

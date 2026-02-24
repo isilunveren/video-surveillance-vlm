@@ -1,0 +1,476 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_02_-_Cooking_Cookie/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "food",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"food\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 4.057905912399292
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 0.959,
+    "frame_path": "../results/multi_video_test/Video_02_-_Cooking_Cookie/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.9566290378570557
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 1.919,
+    "frame_path": "../results/multi_video_test/Video_02_-_Cooking_Cookie/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 4.208500862121582
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 2.878,
+    "frame_path": "../results/multi_video_test/Video_02_-_Cooking_Cookie/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "pastry",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"pastry\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.9981329441070557
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 3.837,
+    "frame_path": "../results/multi_video_test/Video_02_-_Cooking_Cookie/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "baked goods",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"baked goods\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.792943000793457
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 4.796,
+    "frame_path": "../results/multi_video_test/Video_02_-_Cooking_Cookie/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "cookie",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"cookie\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 4.3069140911102295
+  }
+]

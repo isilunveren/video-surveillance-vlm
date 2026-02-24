@@ -1,0 +1,299 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.144078254699707
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 1.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.7706351280212402
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 2.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.361738920211792
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 3.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.772298812866211
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 4.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.1993820667266846
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 5.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.425792932510376
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 6.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 1.98702073097229
+  },
+  {
+    "frame_id": 7,
+    "timestamp": 7.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00007.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.330824136734009
+  },
+  {
+    "frame_id": 8,
+    "timestamp": 8.0,
+    "frame_path": "../results/multi_video_test/Video_07_-_Park_Walk/frames/frame_00008.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "bench",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "person",
+        "action": "walking",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "tree",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"bench\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"person\",\n      \"action\": \"walking\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"tree\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.3626210689544678
+  }
+]

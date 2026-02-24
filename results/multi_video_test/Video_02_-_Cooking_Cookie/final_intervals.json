@@ -1,0 +1,2014 @@
+[
+  {
+    "interval_id": "I0000",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "A1",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0001",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "A2",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0002",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "A3",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0003",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "A4",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0004",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "B1",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0005",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0006",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0007",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "B4",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0008",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "C1",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0009",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "C2",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0010",
+    "object_type": "food",
+    "action": "none",
+    "grid_cell": "C3",
+    "start_frame": 0,
+    "end_frame": 0,
+    "start_time": 0.0,
+    "end_time": 0.0,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0011",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A1",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0012",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A1",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0013",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A2",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0014",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A2",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0015",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A3",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0016",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A3",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0017",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A4",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0018",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "A4",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0019",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B1",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0020",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B1",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0021",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0022",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0023",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0024",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0025",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B4",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0026",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "B4",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0027",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C1",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0028",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C1",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0029",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C2",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0030",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C2",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0031",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C3",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0032",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C3",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0033",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C4",
+    "start_frame": 1,
+    "end_frame": 1,
+    "start_time": 0.959,
+    "end_time": 0.959,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0034",
+    "object_type": "cookie",
+    "action": "none",
+    "grid_cell": "C4",
+    "start_frame": 5,
+    "end_frame": 5,
+    "start_time": 4.796,
+    "end_time": 4.796,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0035",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "A1",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "far",
+        "grid_distance": 5,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0036",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "A2",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0037",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "A3",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0038",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "A4",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "far",
+        "grid_distance": 5,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0039",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "B1",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0040",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0041",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0042",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "B4",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0043",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "C1",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 5,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0044",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "C2",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0045",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "C3",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0046",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0046",
+    "object_type": "pastry",
+    "action": "none",
+    "grid_cell": "C4",
+    "start_frame": 2,
+    "end_frame": 3,
+    "start_time": 1.919,
+    "end_time": 2.878,
+    "confidence": "high",
+    "frame_count": 2,
+    "duration": 0.96,
+    "spatial_relationships": [
+      {
+        "target_interval_id": "I0035",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A1",
+        "spatial_relation": "far",
+        "grid_distance": 5,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0036",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A2",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0037",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A3",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0038",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "A4",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0039",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B1",
+        "spatial_relation": "far",
+        "grid_distance": 4,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0040",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B2",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0041",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B3",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0042",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "B4",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0043",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C1",
+        "spatial_relation": "far",
+        "grid_distance": 3,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0044",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C2",
+        "spatial_relation": "near",
+        "grid_distance": 2,
+        "temporal_overlap": 0.96
+      },
+      {
+        "target_interval_id": "I0045",
+        "target_object_type": "pastry",
+        "target_action": "none",
+        "target_grid_cell": "C3",
+        "spatial_relation": "adjacent",
+        "grid_distance": 1,
+        "temporal_overlap": 0.96
+      }
+    ]
+  },
+  {
+    "interval_id": "I0047",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "A1",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0048",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "A2",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0049",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "A3",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0050",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "A4",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0051",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "B1",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0052",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "B2",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0053",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "B3",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0054",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "B4",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0055",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "C1",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0056",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "C2",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  },
+  {
+    "interval_id": "I0057",
+    "object_type": "baked goods",
+    "action": "none",
+    "grid_cell": "C3",
+    "start_frame": 4,
+    "end_frame": 4,
+    "start_time": 3.837,
+    "end_time": 3.837,
+    "confidence": "high",
+    "frame_count": 1,
+    "duration": 0.0,
+    "spatial_relationships": []
+  }
+]

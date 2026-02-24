@@ -1,0 +1,477 @@
+[
+  {
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00000.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "cabinet",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "structure",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"cabinet\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"structure\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.1632328033447266
+  },
+  {
+    "frame_id": 1,
+    "timestamp": 1.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00001.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "basket",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "low"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"basket\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.9573628902435303
+  },
+  {
+    "frame_id": 2,
+    "timestamp": 2.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00002.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "cabinet",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "basket",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"cabinet\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"basket\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.830767869949341
+  },
+  {
+    "frame_id": 3,
+    "timestamp": 3.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00003.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dresser",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "toy",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "medium"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dresser\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"toy\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.4277119636535645
+  },
+  {
+    "frame_id": 4,
+    "timestamp": 4.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00004.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dresser",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "toys",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "person",
+        "action": "holding hands",
+        "confidence": "low"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dresser\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"toys\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding hands\",\n      \"confidence\": \"low\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.0212347507476807
+  },
+  {
+    "frame_id": 5,
+    "timestamp": 5.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00005.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "table",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "toy",
+        "action": "none",
+        "confidence": "medium"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "decoration",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C3",
+        "object_type": "pillow",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"table\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"toy\",\n      \"action\": \"none\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"decoration\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C3\",\n      \"object_type\": \"pillow\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.009567975997925
+  },
+  {
+    "frame_id": 6,
+    "timestamp": 6.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00006.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "dresser",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "stool",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "standing",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "basket",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "basket",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "pillow",
+        "action": "none",
+        "confidence": "low"
+      },
+      {
+        "grid_cell": "C4",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "low"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"dresser\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"stool\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"standing\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"basket\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"basket\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"pillow\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"grid_cell\": \"C4\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"low\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.698033094406128
+  },
+  {
+    "frame_id": 7,
+    "timestamp": 7.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00007.jpg",
+    "detections": [
+      {
+        "grid_cell": "B1",
+        "object_type": "person",
+        "action": "holding hands",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding hands",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "decoration",
+        "action": "hanging",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C2",
+        "object_type": "basket",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "C1",
+        "object_type": "stool",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "cabinet",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A4",
+        "object_type": "wooden frame",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B4",
+        "object_type": "pillow",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"person\",\n      \"action\": \"holding hands\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding hands\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"decoration\",\n      \"action\": \"hanging\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C2\",\n      \"object_type\": \"basket\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"C1\",\n      \"object_type\": \"stool\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"cabinet\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A4\",\n      \"object_type\": \"wooden frame\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B4\",\n      \"object_type\": \"pillow\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.6068599224090576
+  },
+  {
+    "frame_id": 8,
+    "timestamp": 8.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00008.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "shelf",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A1",
+        "object_type": "book",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B1",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "B3",
+        "object_type": "pillow",
+        "action": "none",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "decoration",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"shelf\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"book\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B1\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"B3\",\n      \"object_type\": \"pillow\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"decoration\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 3.0740180015563965
+  },
+  {
+    "frame_id": 9,
+    "timestamp": 9.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00009.jpg",
+    "detections": [
+      {
+        "grid_cell": "A1",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A2",
+        "object_type": "person",
+        "action": "holding object",
+        "confidence": "high"
+      },
+      {
+        "grid_cell": "A3",
+        "object_type": "bed",
+        "action": "none",
+        "confidence": "high"
+      }
+    ],
+    "raw_gemini_output": "```json\n{\n  \"detections\": [\n    {\n      \"grid_cell\": \"A1\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A2\",\n      \"object_type\": \"person\",\n      \"action\": \"holding object\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"grid_cell\": \"A3\",\n      \"object_type\": \"bed\",\n      \"action\": \"none\",\n      \"confidence\": \"high\"\n    }\n  ]\n}\n```",
+    "processing_time": 2.357235908508301
+  },
+  {
+    "frame_id": 10,
+    "timestamp": 10.0,
+    "frame_path": "../results/multi_video_test/Video_03_-_Kids_Turning/frames/frame_00010.jpg",
+    "detections": [],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. Please migrate to Gemini 2.5 Flash Image (models/gemini-2.5-flash-image) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_requests_per_model', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel', 'quotaDimensions': {'model': 'gemini-2.0-flash-exp', 'location': 'global'}, 'quotaValue': '10'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '53s'}]}}"
+  }
+]
